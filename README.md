@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-certification-hero-en-dark.webp">
-  <img src="docs/assets/dsh-certification-hero-en-light.webp" width="100%" alt="dsh-certification: a five-dimension attestation registry — data/attestations.json records 1 attested repo (PerryLink/dsh-auto-review, grade A, snapshot 2026-12-14) across manifest, build hygiene, supply chain (Scorecard 5.0), release integrity and install smoke, and check-freshness.mjs asserts freshness, the dsh-cert-mcp mirror sha256 and both README markers">
+  <img src="docs/assets/dsh-certification-hero-en-light.webp" width="100%" alt="dsh-certification: a five-dimension attestation registry — data/attestations.json records 1 attested repo (PerryLink/dsh-auto-review, grade A, snapshot 2026-12-15) across manifest, build hygiene, supply chain (Scorecard 5.0), release integrity and install smoke, and check-freshness.mjs asserts freshness, the dsh-cert-mcp mirror sha256 and both README markers">
 </picture>
 
 # dsh-certification
@@ -27,9 +27,9 @@ Community certification for DeepSeek Harness plugins: a public spec, a machine-c
 
 ## The five dimensions
 
-![dsh-certification: a real terminal run of node scripts/check-freshness.mjs — freshness ok (oldest generatedAt 2026-12-14, 0 days old, limit 30), mirror ok (sha256 36c9557c24184a45… identical), roster-count 98 ok, attested-count 1 ok and the baseline-batch prose 98/87/8/3/1 ok, ending in check-freshness: ok](docs/assets/dsh-certification-demo.gif)
+![dsh-certification: a real terminal run of node scripts/check-freshness.mjs — freshness ok (oldest generatedAt 2026-12-15, 0 days old, limit 30), mirror ok (sha256 d49531c5d06c3fc7… identical), roster-count 98 ok, attested-count 1 ok and the baseline-batch prose 98/87/8/3/1 ok, ending in check-freshness: ok](docs/assets/dsh-certification-demo.gif)
 
-*Animated: node scripts/check-freshness.mjs re-run on 2026-12-14 with DSH_KIT_ROSTER pointing at the dsh-kit roster checkout — real stdout, no network calls.*
+*Animated: node scripts/check-freshness.mjs re-run on 2026-12-15 with DSH_KIT_ROSTER pointing at the dsh-kit roster checkout — real stdout, no network calls.*
 
 | Dimension | Evidence source | Checks |
 |---|---|---|

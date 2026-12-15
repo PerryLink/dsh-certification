@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-certification-hero-en-dark.webp">
-  <img src="docs/assets/dsh-certification-hero-en-light.webp" width="100%" alt="dsh-certification: पाँच आयामों का अटेस्टेशन रजिस्ट्री — data/attestations.json में 1 अटेस्टेड रिपॉज़िटरी (PerryLink/dsh-auto-review, grade A, snapshot 2026-12-14) दर्ज है, जो manifest, build hygiene, supply chain (Scorecard 5.0), release integrity और install smoke को कवर करती है; check-freshness.mjs ताज़गी, dsh-cert-mcp मिरर का sha256 और दोनों README मार्कर जाँचता है">
+  <img src="docs/assets/dsh-certification-hero-en-light.webp" width="100%" alt="dsh-certification: पाँच आयामों का अटेस्टेशन रजिस्ट्री — data/attestations.json में 1 अटेस्टेड रिपॉज़िटरी (PerryLink/dsh-auto-review, grade A, snapshot 2026-12-15) दर्ज है, जो manifest, build hygiene, supply chain (Scorecard 5.0), release integrity और install smoke को कवर करती है; check-freshness.mjs ताज़गी, dsh-cert-mcp मिरर का sha256 और दोनों README मार्कर जाँचता है">
 </picture>
 
 # dsh-certification
@@ -27,9 +27,9 @@ DeepSeek Harness प्लगइन के लिए सामुदायिक
 
 ## पाँच आयाम
 
-![dsh-certification: node scripts/check-freshness.mjs का असली टर्मिनल रन — freshness ok (सबसे पुराना generatedAt 2026-12-14, 0 दिन, सीमा 30), mirror ok (sha256 36c9557c24184a45… समान), roster-count 98 ok, attested-count 1 ok और baseline-batch वाक्य 98/87/8/3/1 ok, अंत में check-freshness: ok](docs/assets/dsh-certification-demo.gif)
+![dsh-certification: node scripts/check-freshness.mjs का असली टर्मिनल रन — freshness ok (सबसे पुराना generatedAt 2026-12-15, 0 दिन, सीमा 30), mirror ok (sha256 d49531c5d06c3fc7… समान), roster-count 98 ok, attested-count 1 ok और baseline-batch वाक्य 98/87/8/3/1 ok, अंत में check-freshness: ok](docs/assets/dsh-certification-demo.gif)
 
-*एनिमेशन: 2026-12-14 को DSH_KIT_ROSTER को dsh-kit roster checkout पर इंगित करते हुए node scripts/check-freshness.mjs का दोबारा रन — असली stdout, कोई नेटवर्क कॉल नहीं।*
+*एनिमेशन: 2026-12-15 को DSH_KIT_ROSTER को dsh-kit roster checkout पर इंगित करते हुए node scripts/check-freshness.mjs का दोबारा रन — असली stdout, कोई नेटवर्क कॉल नहीं।*
 
 | आयाम | साक्ष्य स्रोत | जाँच |
 |---|---|---|

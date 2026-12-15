@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-certification-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-certification-hero-zh-light.webp" width="100%" alt="dsh-certification：五维认证注册表 —— data/attestations.json 记录 1 个已认证仓库（PerryLink/dsh-auto-review，等级 A，快照 2026-12-14），覆盖 manifest、构建卫生、供应链（Scorecard 5.0）、发布完整性与安装冒烟五个维度；check-freshness.mjs 断言时效、dsh-cert-mcp 镜像 sha256 与两个 README 标记">
+  <img src="docs/assets/dsh-certification-hero-zh-light.webp" width="100%" alt="dsh-certification：五维认证注册表 —— data/attestations.json 记录 1 个已认证仓库（PerryLink/dsh-auto-review，等级 A，快照 2026-12-15），覆盖 manifest、构建卫生、供应链（Scorecard 5.0）、发布完整性与安装冒烟五个维度；check-freshness.mjs 断言时效、dsh-cert-mcp 镜像 sha256 与两个 README 标记">
 </picture>
 
 # dsh-certification
@@ -27,9 +27,9 @@
 
 ## 五个维度
 
-![dsh-certification 真实终端运行 node scripts/check-freshness.mjs：freshness ok（最旧 generatedAt 2026-12-14，0 天，上限 30）、mirror ok（sha256 36c9557c24184a45… 一致）、roster-count 98 ok、attested-count 1 ok、baseline-batch 正文 98/87/8/3/1 ok，最后 check-freshness: ok](docs/assets/dsh-certification-demo.gif)
+![dsh-certification 真实终端运行 node scripts/check-freshness.mjs：freshness ok（最旧 generatedAt 2026-12-15，0 天，上限 30）、mirror ok（sha256 d49531c5d06c3fc7… 一致）、roster-count 98 ok、attested-count 1 ok、baseline-batch 正文 98/87/8/3/1 ok，最后 check-freshness: ok](docs/assets/dsh-certification-demo.gif)
 
-*动图：本仓库门禁于 2026-12-14 的复跑，DSH_KIT_ROSTER 指向 dsh-kit 名册副本——真实 stdout，不联网。*
+*动图：本仓库门禁于 2026-12-15 的复跑，DSH_KIT_ROSTER 指向 dsh-kit 名册副本——真实 stdout，不联网。*
 
 | 维度 | 证据来源 | 检查项 |
 |---|---|---|
