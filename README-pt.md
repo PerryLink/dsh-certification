@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-certification-hero-en-dark.webp">
-  <img src="docs/assets/dsh-certification-hero-en-light.webp" width="100%" alt="dsh-certification: um registro de atestações de cinco dimensões — data/attestations.json registra 1 repositório atestado (PerryLink/dsh-auto-review, grau A, snapshot 2026-11-01) em manifest, higiene de build, cadeia de suprimentos (Scorecard 4.1), integridade de release e fumaça de instalação; check-freshness.mjs verifica o frescor, o sha256 do espelho dsh-cert-mcp e os dois marcadores do README">
+  <img src="docs/assets/dsh-certification-hero-en-light.webp" width="100%" alt="dsh-certification: um registro de atestações de cinco dimensões — data/attestations.json registra 1 repositório atestado (PerryLink/dsh-auto-review, grau A, snapshot 2026-12-14) em manifest, higiene de build, cadeia de suprimentos (Scorecard 5.0), integridade de release e fumaça de instalação; check-freshness.mjs verifica o frescor, o sha256 do espelho dsh-cert-mcp e os dois marcadores do README">
 </picture>
 
 # dsh-certification
@@ -27,9 +27,9 @@ Certificação comunitária para plugins do DeepSeek Harness: uma especificaçã
 
 ## As cinco dimensões
 
-![dsh-certification: execução real em terminal de node scripts/check-freshness.mjs — freshness ok (generatedAt mais antigo 2026-11-01, 20 dias, limite 30), mirror ok (sha256 bab74bc817b1b511… idêntico), roster-count 98 ok, attested-count 1 ok e a prosa do lote base 98/87/8/3/1 ok, terminando em check-freshness: ok](docs/assets/dsh-certification-demo.gif)
+![dsh-certification: execução real em terminal de node scripts/check-freshness.mjs — freshness ok (generatedAt mais antigo 2026-12-14, 0 dias, limite 30), mirror ok (sha256 36c9557c24184a45… idêntico), roster-count 98 ok, attested-count 1 ok e a prosa do lote base 98/87/8/3/1 ok, terminando em check-freshness: ok](docs/assets/dsh-certification-demo.gif)
 
-*Animação: node scripts/check-freshness.mjs reexecutado em 2026-11-21 com DSH_KIT_ROSTER apontando para o checkout do roster dsh-kit — stdout real, sem chamadas de rede.*
+*Animação: node scripts/check-freshness.mjs reexecutado em 2026-12-14 com DSH_KIT_ROSTER apontando para o checkout do roster dsh-kit — stdout real, sem chamadas de rede.*
 
 | Dimensão | Fonte de evidência | Verificações |
 |---|---|---|
@@ -111,7 +111,7 @@ O crosswalk completo — o que cada dimensão prova, a que portão ela pode alim
 4. Pilotar com outros autores de plugins de destaque
 5. Propor a exibição do badge à lista canônica e aos marketplaces (apenas link, sem endosso)
 
-**Linha da família DSH:** este repositório pertence à **família de plugins PerryLink DeepSeek Harness**, cuja linha atual é `dsh-v0.2.2-alpha.3`.
+**Linha da família DSH:** este repositório pertence à **família de plugins PerryLink DeepSeek Harness**, cuja linha atual é `dsh-v0.3.0-rc.1`.
 
 ## PerryLink DSH Plugin Family
 

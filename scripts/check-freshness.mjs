@@ -37,7 +37,13 @@ const MAX_AGE_DAYS = 30
 const REGISTRY = path.join(root, 'data', 'attestations.json')
 const README = path.join(root, 'README.md')
 const MIRROR = path.resolve(process.env.DSH_CERT_MIRROR ?? path.join(root, '..', 'dsh-cert-mcp', 'data', 'attestations.json'))
-const ROSTER = path.resolve(process.env.DSH_KIT_ROSTER ?? path.join(root, '..', 'dsh-plugin-kit', 'data', 'repos.json'))
+const ROSTER_CANDIDATES = [
+  path.join(root, '..', 'dsh-plugin-kit', 'data', 'repos.json'),
+  path.join(root, '..', 'dsh-kit', 'data', 'repos.json'),
+]
+const ROSTER = process.env.DSH_KIT_ROSTER !== undefined
+  ? path.resolve(process.env.DSH_KIT_ROSTER)
+  : path.resolve(ROSTER_CANDIDATES.find(candidate => fs.existsSync(candidate)) ?? ROSTER_CANDIDATES[0])
 
 const DAY_MS = 86_400_000
 const failures = []
@@ -172,16 +178,22 @@ if (!registry.message) {
           fail(`markers: ${path.basename(ROSTER)} entries without a status field: ${missingStatus.join(', ')}`)
         } else {
           const byStatus = { active: 0, frozen: 0, retired: 0 }
+          const unknownStatus = []
           for (const repo of repos) {
             if (repo?.role === 'infra') continue
-            byStatus[repo.status] += 1
+            if (Object.hasOwn(byStatus, repo.status)) byStatus[repo.status] += 1
+            else unknownStatus.push(`${repo?.name ?? 'unknown'}: ${JSON.stringify(repo?.status)}`)
           }
-          const bold = [...stated[1].matchAll(/\*\*(\d+)\*\*/g)].map((match) => Number(match[1]))
-          const want = [pluginRepos, byStatus.active, byStatus.frozen, byStatus.retired, attested]
-          if (bold.join(',') !== want.join(',')) {
-            fail(`markers: the baseline-batch sentence states ${bold.join('/')} but the roster derives ${want.join('/')} (plugin repos / active / frozen / retired / attested)`)
+          if (unknownStatus.length > 0) {
+            fail(`markers: roster entries with unknown status: ${unknownStatus.join(', ')} (expected active/frozen/retired)`)
           } else {
-            notes.push(`markers: baseline-batch prose ${bold.join('/')} ok`)
+            const bold = [...stated[1].matchAll(/\*\*(\d+)\*\*/g)].map((match) => Number(match[1]))
+            const want = [pluginRepos, byStatus.active, byStatus.frozen, byStatus.retired, attested]
+            if (bold.join(',') !== want.join(',')) {
+              fail(`markers: the baseline-batch sentence states ${bold.join('/')} but the roster derives ${want.join('/')} (plugin repos / active / frozen / retired / attested)`)
+            } else {
+              notes.push(`markers: baseline-batch prose ${bold.join('/')} ok`)
+            }
           }
         }
       }
