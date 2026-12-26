@@ -201,6 +201,30 @@ if (!registry.message) {
   }
 }
 
+// 4. optional entry metadata hygiene ----------------------------------------
+if (!registry.message && Array.isArray(registry.json.entries)) {
+  const VALID_MAINT = new Set(['active', 'frozen', 'retired'])
+  for (const entry of registry.json.entries) {
+    const label = entry?.repo ?? 'unknown'
+    if (entry?.maintenance !== undefined) {
+      if (!VALID_MAINT.has(entry.maintenance)) {
+        fail(`metadata: ${label} has invalid maintenance=${JSON.stringify(entry.maintenance)} (expected active|frozen|retired)`)
+      } else if (entry.maintenance === 'retired') {
+        const rep = entry?.replacement
+        const okRep = typeof rep === 'string' && rep.trim().length > 0
+        if (!okRep) fail(`metadata: ${label} has maintenance=retired without a non-empty replacement`)
+      }
+    }
+    if (entry?.bundleReady !== undefined && typeof entry.bundleReady !== 'boolean') {
+      fail(`metadata: ${label} bundleReady must be boolean (got ${typeof entry.bundleReady})`)
+    }
+    if (entry?.dshBand !== undefined && (typeof entry.dshBand !== 'string' || entry.dshBand.trim().length === 0)) {
+      fail(`metadata: ${label} dshBand must be a non-empty string`)
+    }
+  }
+  notes.push('metadata: optional entry fields (maintenance/replacement/bundleReady/dshBand) ok')
+}
+
 // Report ---------------------------------------------------------------------
 for (const note of notes) console.log(note)
 for (const message of failures) console.error(message)

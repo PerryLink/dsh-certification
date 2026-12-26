@@ -1,8 +1,14 @@
 {
   "schema": "dsh-certification-standards-crosswalk/1",
-  "version": "1.0.0",
-  "updatedAt": "2026-11-01",
+  "version": "1.1.0",
+  "updatedAt": "2026-12-26",
   "nonOfficial": true,
+  "dshCompatibilityAnchor": {
+    "dshBands": ["0.3.x (>=0.3.0-rc.4)", "0.4.x (>=0.4.0-alpha.1)"],
+    "node": ">=24.9.0 <25",
+    "cordis": "^4.2.1",
+    "optionalEntryMetadata": ["maintenance", "replacement", "bundleReady", "dshBand"]
+  },
   "disclaimer": "Not an official DeepSeek standard, not a certification of any DSH level, not a security audit, and not a legal GB / GB-T / GB-Z instrument. The GB analogy in the standards repository is a communication aid only.",
   "canonical": {
     "machine": "spec/levels.json",
@@ -384,7 +390,7 @@
     "note": "Curated like the registry. scripts/check-freshness.mjs does not read this file, so it changes no grade and no gate; nothing catches drift, so review it by hand.",
     "syncWith": "spec/levels.json#/crosswalk/dsh-certification",
     "syncRule": "Change both sides in the same review. Never add coverage before the harness exists; never remove a not-covered because a grade is high.",
-    "reviewedAgainst": "dsh-levels/1 1.0.0-rc.1 (draft), 2026-11-01",
+    "reviewedAgainst": "dsh-levels/1 1.0.0-rc.1 (draft) + DSH 0.3.x/0.4.x anchor, 2026-12-26",
     "futureLevelFields": [
       "level",
       "levelVersion",

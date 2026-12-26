@@ -115,9 +115,18 @@ No mapping is defined and none should be invented: E `ok` is not `runtime`; E `s
 - A combined score, ranking or ordering derived from a grade plus a level.
 - That a stale snapshot describes a plugin as it is now. The 30-day gate exists because it does not.
 
-This document adds no attested entry and changes no grade. `data/attestations.json`, `badges/` and the freshness gate are untouched.
+This document adds no attested entry and changes no grade. `data/attestations.json`, `badges/` and the freshness gate remain backward-compatible.
 
-## 8. Maintaining this crosswalk
+## 8. Optional registry metadata (lifecycle & DSH 0.3/0.4 readiness)
+
+Starting with `dsh-attestation-registry/1`, entries may carry four optional machine-checked fields validated by `scripts/check-freshness.mjs` (never changing grades or collapsing axes):
+
+- `maintenance`: `"active" | "frozen" | "retired"` — aligned with `dsh-family-catalog` (`facets.json`) and `dsh-plugin-kit` roster statuses.
+- `replacement`: non-empty string (required whenever `maintenance === "retired"`), naming the successor package or migration target.
+- `bundleReady`: boolean indicating whether the attested artifact declares `dsh.bundle.patch` (zero-friction profile install without manual wiring).
+- `dshBand`: non-empty semver band string (for example `>=0.3.0-rc.4 <0.5.0-0 || >=0.4.0-alpha.1 <0.5.0-0`) recording the attested DSH host compatibility window.
+
+## 9. Maintaining this crosswalk
 
 - **Curated, not generated.** Like the registry, this file is hand-written. `scripts/check-freshness.mjs` does not read it, so a mistake here cannot change a grade — and nothing catches drift, so review it by hand.
 - **One-way mirror.** The standards repository already carries a crosswalk entry for this repo in `spec/levels.json` (`crosswalk.dsh-certification`: `entry: [manifest, installSmoke, securityVeto]`, `flow`/`boost`: `not-covered`). This file splits the veto out as `vetoGate` because it is this repository's policy precondition, not an ENTRY gate. That is a deliberate difference in shape, not extra coverage.
