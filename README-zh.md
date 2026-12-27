@@ -234,3 +234,7 @@ MIT。见 [LICENSE](./LICENSE)。
 ## HCB 数据
 
 [HCB](https://github.com/PerryLink/dsh-hcb) 0.12.0 —— **136 项已检查 + 7 项已实测 / 3 条 FLOW `manual` / gate 2 受阻 · 31 条 review · 109 条 pilot · 1 条 `production-candidate`** —— 检查器**在 `dsh-standards@1.7.0` 上 143/143 行通过** —— 是声明式兼容性 / 轨道 / 风险的权威来源。7 条已实测行是 `dsh-plugin-guide@0.5.9`（唯一的 production-candidate）加上 `dsh-budget@0.4.26`、`dsh-defend@0.3.28`、`dsh-mask@0.2.25`、`dsh-memento@0.5.31`、`dsh-observe@0.2.28`、`dsh-test-drive@0.3.26`；其余 136 行未经实测，因此这并不使名册达到生产就绪。注册表可以链接 HCB 行；**认证 A–D 与 HCB gate 正交**。
+
+## DSH 兼容性
+
+- 已适配 **DeepSeek Harness `0.4.0-rc.1`**（Cordis 4.x 生命周期与插件契约，`engines.dsh`: `>=0.3.0-rc.4 <0.5.0-0`）。

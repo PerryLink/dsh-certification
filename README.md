@@ -234,3 +234,7 @@ MIT. See [LICENSE](./LICENSE).
 ## HCB data
 
 [HCB](https://github.com/PerryLink/dsh-hcb) 0.12.0 — **136 checked + 7 tested / 3 FLOW `manual` / gate 2 blocked · 31 review · 109 pilot · 1 `production-candidate`** — checker **143/143 rows on `dsh-standards@1.7.0`** — is the canonical source for declared compatibility / tracks / risk. The 7 tested rows are `dsh-plugin-guide@0.5.9` (the only production-candidate) plus `dsh-budget@0.4.26`, `dsh-defend@0.3.28`, `dsh-mask@0.2.25`, `dsh-memento@0.5.31`, `dsh-observe@0.2.28`, `dsh-test-drive@0.3.26`; the other 136 rows are not tested, so this does not make the roster production-ready. The registry can link HCB rows; **certification A–D and HCB gate are orthogonal**.
+
+## DSH 兼容性
+
+- 已适配 **DeepSeek Harness `0.4.0-rc.1`**（Cordis 4.x 生命周期与插件契约，`engines.dsh`: `>=0.3.0-rc.4 <0.5.0-0`）。
