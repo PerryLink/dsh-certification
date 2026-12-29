@@ -29,7 +29,7 @@ DeepSeek Harness プラグイン向けのコミュニティ認証：公開仕様
 
 ![dsh-certification：node scripts/check-freshness.mjs の実端末実行結果 — freshness ok（最古の generatedAt 2026-12-15、0 日、上限 30）、mirror ok（sha256 d49531c5d06c3fc7… 一致）、roster-count 98 ok、attested-count 1 ok、baseline-batch 本文 98/87/8/3/1 ok、最後に check-freshness: ok](docs/assets/dsh-certification-demo.gif)
 
-*アニメーション：2026-12-15 に `DSH_KIT_ROSTER` を `dsh-kit` 名簿チェックアウトに向けて `node scripts/check-freshness.mjs` を再実行した実際の stdout（ネットワーク接続なし）。*
+*アニメーション：2026-12-15 に `DSH_KIT_ROSTER` を `perrylink-dsh-kit` 名簿チェックアウトに向けて `node scripts/check-freshness.mjs` を再実行した実際の stdout（ネットワーク接続なし）。*
 
 | 次元 | 証跡ソース | チェック内容 |
 |---|---|---|
@@ -107,7 +107,7 @@ DSH 採用レベルは本リポジトリ外のプライベートプロジェク�
 > **2026-12-29 更新：** 名簿は現在 `dsh-plugin-kit/data/repos.json`（kit の infra 行を含め全 99 件）から **98** 件の非 infra リポジトリ — **87 active / 8 frozen / 3 retired** — を導出しています。以下の数値はそのソースに合わせて更新済みです。
 
 3. PerryLink プラグインファミリーを最初のベースラインバッチとして認証：ファミリー名簿に **98** 件のプラグインリポジトリ — **87** 件がアクティブ保守、**8** 件が凍結、**3** 件が退役（`role` が `infra` 以外の全エントリ）— 現時点で **1** 件認証済み。両カウントは手入力ではなく導出値であり、`scripts/check-freshness.mjs` がこれらおよびこの文中の太字の数値を `dsh-plugin-kit/data/repos.json` と本レジストリに対して検証します。 <!-- roster-count: 98 --><!-- attested-count: 1 -->
-   - ⚠️ **この 98 の範囲（ファミリー総数と誤読しないために）** — 権威ある表は [`dsh-kit` の README「Family counts — one definition per number」](https://github.com/PerryLink/dsh-kit#family-counts--one-definition-per-number) にあります。この数値は機械可読な名簿ファイル（99 件 = この 98 件 + `dsh-plugin-kit` の infra 行）に基づくものであり、45 行のファミリー表（退役行を保持）や install-spec 一覧（退役メンバーを除外）とは異なります。
+   - ⚠️ **この 98 の範囲（ファミリー総数と誤読しないために）** — 権威ある表は [`perrylink-dsh-kit` の README「Family counts — one definition per number」](https://github.com/PerryLink/dsh-kit#family-counts--one-definition-per-number) にあります。この数値は機械可読な名簿ファイル（99 件 = この 98 件 + `dsh-plugin-kit` の infra 行）に基づくものであり、45 行のファミリー表（退役行を保持）や install-spec 一覧（退役メンバーを除外）とは異なります。
 4. 他の主要プラグイン作者とのパイロット
 5. 公式一覧およびマーケットプレイスへのバッジ表示提案（リンクのみ、非保証）
 

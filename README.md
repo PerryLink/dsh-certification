@@ -29,7 +29,7 @@ Community certification for DeepSeek Harness plugins: a public spec, a machine-c
 
 ![dsh-certification: a real terminal run of node scripts/check-freshness.mjs — freshness ok (oldest generatedAt 2026-12-15, 0 days old, limit 30), mirror ok (sha256 d49531c5d06c3fc7… identical), roster-count 98 ok, attested-count 1 ok and the baseline-batch prose 98/87/8/3/1 ok, ending in check-freshness: ok](docs/assets/dsh-certification-demo.gif)
 
-*Animated: node scripts/check-freshness.mjs re-run on 2026-12-15 with DSH_KIT_ROSTER pointing at the dsh-kit roster checkout — real stdout, no network calls.*
+*Animated: node scripts/check-freshness.mjs re-run on 2026-12-15 with DSH_KIT_ROSTER pointing at the perrylink-dsh-kit roster checkout — real stdout, no network calls.*
 
 | Dimension | Evidence source | Checks |
 |---|---|---|
@@ -107,7 +107,7 @@ The full crosswalk — what each dimension proves, which gate it can feed, and w
 > **2026-12-29 update:** the roster now derives **98** non-infra repos — **87 active / 8 frozen / 3 retired** — from `dsh-plugin-kit/data/repos.json` (99 entries including the kit infra row). The numbers below are updated to that source.
 
 3. Attest the PerryLink plugin family as the first baseline batch: **98** plugin repos in the family roster — **87** actively maintained, **8** frozen and **3** retired, which is every entry whose `role` is not `infra` — and **1** attested so far. Both counts are derived, not hand-typed — `scripts/check-freshness.mjs` asserts them, and the bold numbers in this sentence, against `dsh-plugin-kit/data/repos.json` and against this registry. <!-- roster-count: 98 --><!-- attested-count: 1 -->
-   - ⚠️ **Scope of this 98, so it is not read as the family's size** — the authoritative table is in [`dsh-kit`'s README, "Family counts — one definition per number"](https://github.com/PerryLink/dsh-kit#family-counts--one-definition-per-number). This number is the machine-readable roster file: 99 entries there = these 98 plus the `dsh-plugin-kit` infra entry. It is **not** the 45-row family tables (which keep retired rows and never delete one) and **not** the install-spec list (which excludes retired roster members).
+   - ⚠️ **Scope of this 98, so it is not read as the family's size** — the authoritative table is in [`perrylink-dsh-kit`'s README, "Family counts — one definition per number"](https://github.com/PerryLink/dsh-kit#family-counts--one-definition-per-number). This number is the machine-readable roster file: 99 entries there = these 98 plus the `dsh-plugin-kit` infra entry. It is **not** the 45-row family tables (which keep retired rows and never delete one) and **not** the install-spec list (which excludes retired roster members).
 4. Pilot with other top plugin authors
 5. Propose badge display to the canonical list and marketplaces (link-only, no endorsement)
 

@@ -29,7 +29,7 @@ Certificação comunitária para plugins do DeepSeek Harness: uma especificaçã
 
 ![dsh-certification: execução real em terminal de node scripts/check-freshness.mjs — freshness ok (generatedAt mais antigo 2026-12-15, 0 dias, limite 30), mirror ok (sha256 d49531c5d06c3fc7… idêntico), roster-count 98 ok, attested-count 1 ok e a prosa do lote base 98/87/8/3/1 ok, terminando em check-freshness: ok](docs/assets/dsh-certification-demo.gif)
 
-*Animação: node scripts/check-freshness.mjs reexecutado em 2026-12-15 com DSH_KIT_ROSTER apontando para o checkout do roster dsh-kit — stdout real, sem chamadas de rede.*
+*Animação: node scripts/check-freshness.mjs reexecutado em 2026-12-15 com DSH_KIT_ROSTER apontando para o checkout do roster perrylink-dsh-kit — stdout real, sem chamadas de rede.*
 
 | Dimensão | Fonte de evidência | Verificações |
 |---|---|---|
@@ -107,7 +107,7 @@ O crosswalk completo — o que cada dimensão prova, a que portão ela pode alim
 > **Atualização de 2026-11-01:** o roster agora deriva **98** repositórios não-infra — **87 active / 8 frozen / 3 retired** — de `dsh-plugin-kit/data/repos.json` (99 entradas incluindo a linha de infraestrutura do kit). Os números abaixo estão atualizados para essa fonte; a linha anterior de 94 / 86 / 5 / 3 era a base do lote de antes de outubro.
 
 3. Atestar a família de plugins PerryLink como primeiro lote base: **98** repositórios de plugins no roster da família — **87** mantidos ativamente, **8** congelados e **3** retirados, ou seja, todas as entradas cujo `role` não é `infra` — e **1** atestado até agora. Ambas as contagens são derivadas, não digitadas à mão — `scripts/check-freshness.mjs` as afere, junto com os números em negrito desta frase, contra `dsh-plugin-kit/data/repos.json` e contra este registro. <!-- roster-count: 98 --><!-- attested-count: 1 -->
-   - ⚠️ **Escopo destes 98, para que não seja lido como o tamanho da família** — a tabela autoritativa está no [README do `dsh-kit`, "Family counts — one definition per number"](https://github.com/PerryLink/dsh-kit#family-counts--one-definition-per-number). Este número é o arquivo de roster legível por máquina: 99 entradas lá = estes 98 mais a entrada de infraestrutura `dsh-plugin-kit`. **Não** são as tabelas familiares de 45 linhas (que mantêm as linhas retiradas e nunca apagam nenhuma) nem a lista de especificações de instalação (que exclui os membros retirados do roster).
+   - ⚠️ **Escopo destes 98, para que não seja lido como o tamanho da família** — a tabela autoritativa está no [README do `perrylink-dsh-kit`, "Family counts — one definition per number"](https://github.com/PerryLink/dsh-kit#family-counts--one-definition-per-number). Este número é o arquivo de roster legível por máquina: 99 entradas lá = estes 98 mais a entrada de infraestrutura `dsh-plugin-kit`. **Não** são as tabelas familiares de 45 linhas (que mantêm as linhas retiradas e nunca apagam nenhuma) nem a lista de especificações de instalação (que exclui os membros retirados do roster).
 4. Pilotar com outros autores de plugins de destaque
 5. Propor a exibição do badge à lista canônica e aos marketplaces (apenas link, sem endosso)
 

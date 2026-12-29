@@ -29,7 +29,7 @@
 
 ![dsh-certification 真實終端執行 node scripts/check-freshness.mjs：freshness ok（最舊 generatedAt 2026-12-15，0 天，上限 30）、mirror ok（sha256 d49531c5d06c3fc7… 一致）、roster-count 98 ok、attested-count 1 ok、baseline-batch 正文 98/87/8/3/1 ok，最後 check-freshness: ok](docs/assets/dsh-certification-demo.gif)
 
-*動圖：本倉庫門禁於 2026-12-15 的重跑，DSH_KIT_ROSTER 指向 dsh-kit 名冊副本——真實 stdout，不連網。*
+*動圖：本倉庫門禁於 2026-12-15 的重跑，DSH_KIT_ROSTER 指向 perrylink-dsh-kit 名冊副本——真實 stdout，不連網。*
 
 | 維度 | 證據來源 | 檢查項 |
 |---|---|---|
@@ -107,7 +107,7 @@ DSH 採用等級由本倉庫之外的私有專案 `dsh-standards` 定義（撰�
 > **2026-12-29 更新：** 名冊現在從 `dsh-plugin-kit/data/repos.json` 衍生 **98** 個非 infra 倉庫——**87 active / 8 frozen / 3 retired**——（該檔案含 99 條，包括 kit 的 infra 行）。下面的數字已按該來源更新。
 
 3. 認證 PerryLink 外掛家族作為首個基線批次：家族名冊中有 **98** 個外掛倉庫——**87** 個積極維護、**8** 個凍結、**3** 個退役，即所有 `role` 不是 `infra` 的條目——目前已認證 **1** 個。兩個計數都是衍生而非手寫——`scripts/check-freshness.mjs` 會對照 `dsh-plugin-kit/data/repos.json` 與本註冊表斷言它們，以及這句話中的粗體數字。 <!-- roster-count: 98 --><!-- attested-count: 1 -->
-   - ⚠️ **這個 98 的範圍，以免被誤讀為家族規模** —— 權威表格在 [`dsh-kit` 的 README「Family counts — one definition per number」](https://github.com/PerryLink/dsh-kit#family-counts--one-definition-per-number)一節。這個數字是機器可讀的名冊檔案：那裡 99 條 = 這 98 條加上 `dsh-plugin-kit` 這條 infra 條目。它**不是** 45 行的家族表格（保留退役行、從不刪除任何一行），也**不是**安裝規格清單（排除已退役的名冊成員）。
+   - ⚠️ **這個 98 的範圍，以免被誤讀為家族規模** —— 權威表格在 [`perrylink-dsh-kit` 的 README「Family counts — one definition per number」](https://github.com/PerryLink/dsh-kit#family-counts--one-definition-per-number)一節。這個數字是機器可讀的名冊檔案：那裡 99 條 = 這 98 條加上 `dsh-plugin-kit` 這條 infra 條目。它**不是** 45 行的家族表格（保留退役行、從不刪除任何一行），也**不是**安裝規格清單（排除已退役的名冊成員）。
 4. 與其他頭部外掛作者試點
 5. 向權威清單與市集提議展示徽章（僅連結，不背書）
 

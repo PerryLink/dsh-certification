@@ -29,7 +29,7 @@ Community-Zertifizierung für DeepSeek-Harness-Plugins: eine öffentliche Spezif
 
 ![dsh-certification: echter Terminallauf von node scripts/check-freshness.mjs — freshness ok (ältester generatedAt 2026-12-15, 0 Tage alt, Limit 30), mirror ok (sha256 d49531c5d06c3fc7… identisch), roster-count 98 ok, attested-count 1 ok und baseline-batch-Text 98/87/8/3/1 ok, endend mit check-freshness: ok](docs/assets/dsh-certification-demo.gif)
 
-*Animation: erneuter Lauf von `node scripts/check-freshness.mjs` am 2026-12-15 mit `DSH_KIT_ROSTER` auf den Checkout des `dsh-kit`-Registers — echtes stdout, keine Netzwerkaufrufe.*
+*Animation: erneuter Lauf von `node scripts/check-freshness.mjs` am 2026-12-15 mit `DSH_KIT_ROSTER` auf den Checkout des `perrylink-dsh-kit`-Registers — echtes stdout, keine Netzwerkaufrufe.*
 
 | Dimension | Nachweisquelle | Prüfungen |
 |---|---|---|
@@ -107,7 +107,7 @@ Die vollständige Zuordnung — was jede Dimension beweist, welches Gate sie spe
 > **Update 2026-12-29:** Das Register leitet nun **98** Nicht-Infra-Repositories ab — **87 active / 8 frozen / 3 retired** — aus `dsh-plugin-kit/data/repos.json` (99 Einträge inklusive der Kit-Infra-Zeile). Die Zahlen unten sind auf diese Quelle aktualisiert.
 
 3. Die PerryLink-Plugin-Familie als ersten Baseline-Batch attestieren: **98** Plugin-Repositories im Familienregister — **87** aktiv gepflegt, **8** eingefroren und **3** eingestellt, also jeder Eintrag, dessen `role` nicht `infra` ist — und bisher **1** attestiert. Beide Zähler sind abgeleitet und nicht von Hand eingetragen — `scripts/check-freshness.mjs` prüft sie sowie die fettgedruckten Zahlen in diesem Satz gegen `dsh-plugin-kit/data/repos.json` und gegen dieses Register. <!-- roster-count: 98 --><!-- attested-count: 1 -->
-   - ⚠️ **Geltungsbereich dieser 98, damit sie nicht als Gesamtgröße der Familie gelesen wird** — die maßgebliche Tabelle steht im [`dsh-kit`-README, „Family counts — one definition per number“](https://github.com/PerryLink/dsh-kit#family-counts--one-definition-per-number). Diese Zahl bezeichnet die maschinenlesbare Registerdatei: 99 Einträge = diese 98 plus der Infra-Eintrag `dsh-plugin-kit`. Sie ist **nicht** identisch mit den 45-zeiligen Familientabellen (die eingestellte Zeilen behalten) und **nicht** mit der install-spec-Liste (die eingestellte Mitglieder ausschließt).
+   - ⚠️ **Geltungsbereich dieser 98, damit sie nicht als Gesamtgröße der Familie gelesen wird** — die maßgebliche Tabelle steht im [`perrylink-dsh-kit`-README, „Family counts — one definition per number“](https://github.com/PerryLink/dsh-kit#family-counts--one-definition-per-number). Diese Zahl bezeichnet die maschinenlesbare Registerdatei: 99 Einträge = diese 98 plus der Infra-Eintrag `dsh-plugin-kit`. Sie ist **nicht** identisch mit den 45-zeiligen Familientabellen (die eingestellte Zeilen behalten) und **nicht** mit der install-spec-Liste (die eingestellte Mitglieder ausschließt).
 4. Pilot mit weiteren führenden Plugin-Autoren
 5. Badge-Anzeige für die kanonische Liste und Marktplätze vorschlagen (nur Link, keine Empfehlung)
 

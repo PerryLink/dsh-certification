@@ -29,7 +29,7 @@
 
 ![dsh-certification 真实终端运行 node scripts/check-freshness.mjs：freshness ok（最旧 generatedAt 2026-12-15，0 天，上限 30）、mirror ok（sha256 d49531c5d06c3fc7… 一致）、roster-count 98 ok、attested-count 1 ok、baseline-batch 正文 98/87/8/3/1 ok，最后 check-freshness: ok](docs/assets/dsh-certification-demo.gif)
 
-*动图：本仓库门禁于 2026-12-15 的复跑，DSH_KIT_ROSTER 指向 dsh-kit 名册副本——真实 stdout，不联网。*
+*动图：本仓库门禁于 2026-12-15 的复跑，DSH_KIT_ROSTER 指向 perrylink-dsh-kit 名册副本——真实 stdout，不联网。*
 
 | 维度 | 证据来源 | 检查项 |
 |---|---|---|
@@ -107,7 +107,7 @@ DSH 采用等级由本仓库之外的私有项目 `dsh-standards` 定义（撰�
 > **2026-11-01 更新：** 名册现在从 `dsh-plugin-kit/data/repos.json` 派生 **98** 个非 infra 仓库——**87 active / 8 frozen / 3 retired**——（该文件含 99 条，包括 kit 的 infra 行）。下面的数字已按该来源更新；旧的 94 / 86 / 5 / 3 一行是十月前批次的基线。
 
 3. 认证 PerryLink 插件家族作为首个基线批次：家族名册中有 **98** 个插件仓库——**87** 个积极维护、**8** 个冻结、**3** 个退役，即所有 `role` 不是 `infra` 的条目——目前已认证 **1** 个。两个计数都是派生而非手写——`scripts/check-freshness.mjs` 会对照 `dsh-plugin-kit/data/repos.json` 与本注册表断言它们，以及这句话中的粗体数字。 <!-- roster-count: 98 --><!-- attested-count: 1 -->
-   - ⚠️ **这个 98 的范围，以免被误读为家族规模** —— 权威表格在 [`dsh-kit` 的 README“Family counts — one definition per number”](https://github.com/PerryLink/dsh-kit#family-counts--one-definition-per-number)一节。这个数字是机器可读的名册文件：那里 99 条 = 这 98 条加上 `dsh-plugin-kit` 这条 infra 条目。它**不是** 45 行的家族表格（保留退役行、从不删除任何一行），也**不是**安装规格清单（排除已退役的名册成员）。
+   - ⚠️ **这个 98 的范围，以免被误读为家族规模** —— 权威表格在 [`perrylink-dsh-kit` 的 README“Family counts — one definition per number”](https://github.com/PerryLink/dsh-kit#family-counts--one-definition-per-number)一节。这个数字是机器可读的名册文件：那里 99 条 = 这 98 条加上 `dsh-plugin-kit` 这条 infra 条目。它**不是** 45 行的家族表格（保留退役行、从不删除任何一行），也**不是**安装规格清单（排除已退役的名册成员）。
 4. 与其他头部插件作者试点
 5. 向权威清单与市场提议展示徽章（仅链接，不背书）
 

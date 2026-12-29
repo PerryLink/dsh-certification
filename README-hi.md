@@ -29,7 +29,7 @@ DeepSeek Harness प्लगइन के लिए सामुदायिक
 
 ![dsh-certification: node scripts/check-freshness.mjs का असली टर्मिनल रन — freshness ok (सबसे पुराना generatedAt 2026-12-15, 0 दिन, सीमा 30), mirror ok (sha256 d49531c5d06c3fc7… समान), roster-count 98 ok, attested-count 1 ok और baseline-batch वाक्य 98/87/8/3/1 ok, अंत में check-freshness: ok](docs/assets/dsh-certification-demo.gif)
 
-*एनिमेशन: 2026-12-15 को DSH_KIT_ROSTER को dsh-kit roster checkout पर इंगित करते हुए node scripts/check-freshness.mjs का दोबारा रन — असली stdout, कोई नेटवर्क कॉल नहीं।*
+*एनिमेशन: 2026-12-15 को DSH_KIT_ROSTER को perrylink-dsh-kit roster checkout पर इंगित करते हुए node scripts/check-freshness.mjs का दोबारा रन — असली stdout, कोई नेटवर्क कॉल नहीं।*
 
 | आयाम | साक्ष्य स्रोत | जाँच |
 |---|---|---|
@@ -107,7 +107,7 @@ DSH adoption स्तर इस रिपॉज़िटरी से बाह
 > **2026-11-01 अपडेट:** roster अब `dsh-plugin-kit/data/repos.json` से **98** गैर-infra रिपॉज़िटरी निकालता है — **87 active / 8 frozen / 3 retired** (99 प्रविष्टियाँ, जिनमें kit की infra पंक्ति शामिल है)। नीचे के आँकड़े उसी स्रोत के अनुसार अपडेट हैं; पुरानी 94 / 86 / 5 / 3 पंक्ति अक्टूबर-पूर्व बैच की baseline थी।
 
 3. PerryLink प्लगइन परिवार को पहले baseline बैच के रूप में अटेस्ट करें: परिवार के roster में **98** प्लगइन रिपॉज़िटरी हैं — **87** सक्रिय रूप से अनुरक्षित, **8** फ़्रोज़न और **3** सेवानिवृत्त, यानी हर वह प्रविष्टि जिसका `role` `infra` नहीं है — और अब तक **1** अटेस्टेड है। दोनों आँकड़े व्युत्पन्न हैं, हाथ से लिखे नहीं — `scripts/check-freshness.mjs` उन्हें और इस वाक्य के bold आँकड़ों को `dsh-plugin-kit/data/repos.json` तथा इस रजिस्ट्री के विरुद्ध जाँचता है। <!-- roster-count: 98 --><!-- attested-count: 1 -->
-   - ⚠️ **इन 98 का दायरा, ताकि इसे परिवार का आकार न पढ़ा जाए** — आधिकारिक तालिका [`dsh-kit` की README, "Family counts — one definition per number"](https://github.com/PerryLink/dsh-kit#family-counts--one-definition-per-number) में है। यह संख्या मशीन-पठनीय roster फ़ाइल है: वहाँ 99 प्रविष्टियाँ = ये 98 प्लस `dsh-plugin-kit` की infra प्रविष्टि। यह **नहीं** है 45-पंक्ति वाली family तालिकाएँ (जो सेवानिवृत्त पंक्तियाँ रखती हैं और कभी कोई नहीं हटातीं) और **नहीं** है install-spec सूची (जो सेवानिवृत्त roster सदस्यों को बाहर रखती है)।
+   - ⚠️ **इन 98 का दायरा, ताकि इसे परिवार का आकार न पढ़ा जाए** — आधिकारिक तालिका [`perrylink-dsh-kit` की README, "Family counts — one definition per number"](https://github.com/PerryLink/dsh-kit#family-counts--one-definition-per-number) में है। यह संख्या मशीन-पठनीय roster फ़ाइल है: वहाँ 99 प्रविष्टियाँ = ये 98 प्लस `dsh-plugin-kit` की infra प्रविष्टि। यह **नहीं** है 45-पंक्ति वाली family तालिकाएँ (जो सेवानिवृत्त पंक्तियाँ रखती हैं और कभी कोई नहीं हटातीं) और **नहीं** है install-spec सूची (जो सेवानिवृत्त roster सदस्यों को बाहर रखती है)।
 4. अन्य शीर्ष प्लगइन लेखकों के साथ पायलट करें
 5. कैनोनिकल सूची और marketplaces को badge प्रदर्शन प्रस्तावित करें (केवल लिंक, कोई समर्थन नहीं)
 

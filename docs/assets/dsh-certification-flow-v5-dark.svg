@@ -69,8 +69,8 @@
 <line x1="44" y1="420" x2="714" y2="420" stroke="#2b3348" stroke-width="1"/>
 <text x="44" y="444" fill="#737b8d" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="11">5 dimensions × 98 roster repos: the registry only publishes what the evidence supports.</text>
 <text x="44" y="464" fill="#737b8d" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="11">check-freshness.mjs asserts freshness, the dsh-cert-mcp mirror sha256, and both README markers.</text>
-<text x="44" y="484" fill="#737b8d" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="11">98 = 87 active + 8 frozen + 3 retired, derived from dsh-kit/data/repos.json.</text>
+<text x="44" y="484" fill="#737b8d" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="11">98 = 87 active + 8 frozen + 3 retired, derived from perrylink-dsh-kit/data/repos.json.</text>
 <line x1="44" y1="564" x2="1056" y2="564" stroke="#2b3348" stroke-width="1"/>
-<text x="44" y="588" fill="#a8b1c4" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="11.5">inputs: data/attestations.json · data/standards-crosswalk.json · dsh-cert-mcp/data/attestations.json · dsh-kit/data/repos.json</text>
+<text x="44" y="588" fill="#a8b1c4" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="11.5">inputs: data/attestations.json · data/standards-crosswalk.json · dsh-cert-mcp/data/attestations.json · perrylink-dsh-kit/data/repos.json</text>
 <text x="44" y="610" fill="#737b8d" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="11.5">outputs: badges/PerryLink__dsh-auto-review.svg · README markers &lt;!-- roster-count: 98 --&gt; &lt;!-- attested-count: 1 --&gt;</text>
 </svg>

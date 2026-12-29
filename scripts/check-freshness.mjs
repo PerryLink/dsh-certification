@@ -39,7 +39,7 @@ const README = path.join(root, 'README.md')
 const MIRROR = path.resolve(process.env.DSH_CERT_MIRROR ?? path.join(root, '..', 'dsh-cert-mcp', 'data', 'attestations.json'))
 const ROSTER_CANDIDATES = [
   path.join(root, '..', 'dsh-plugin-kit', 'data', 'repos.json'),
-  path.join(root, '..', 'dsh-kit', 'data', 'repos.json'),
+  path.join(root, '..', 'perrylink-dsh-kit', 'data', 'repos.json'),
 ]
 const ROSTER = process.env.DSH_KIT_ROSTER !== undefined
   ? path.resolve(process.env.DSH_KIT_ROSTER)
