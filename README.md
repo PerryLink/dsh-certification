@@ -74,7 +74,7 @@ Every score must come from real, reproducible execution — a probe result, a Sc
 
 ## Checks
 
-`node scripts/check-freshness.mjs` is the gate for this repository (`node:` builtins only, zero dependencies) and runs on every push, on every pull request, and weekly:
+`node scripts/check-freshness.mjs` is the gate for this repository (requires Node `^24.22.3 || >=26.13.1`, `node:` builtins only, zero dependencies) and runs on every push, on every pull request, and weekly:
 
 - **freshness** — the registry `generatedAt` and every entry `snapshot` must be at most 30 days old. Stale certification evidence fails the build rather than quietly describing a plugin as it was a month ago.
 - **mirror** — the read-only copy served by `dsh-cert-mcp` must carry the same registry content as `data/attestations.json`, so the live MCP URL can never serve grades this repository no longer stands behind. The comparison runs over LF-normalised text, because the two repositories are separate clones with their own `core.autocrlf` and a raw-byte comparison would report drift that does not exist. When the sibling repository is absent the check reports `SKIP` — an explicit "nothing compared", never a pass.
@@ -111,7 +111,7 @@ The full crosswalk — what each dimension proves, which gate it can feed, and w
 4. Pilot with other top plugin authors
 5. Propose badge display to the canonical list and marketplaces (link-only, no endorsement)
 
-**DSH family line:** this repository belongs to the **PerryLink DeepSeek Harness plugin family**, whose current line is `dsh-v0.3.0-rc.1`.
+**DSH family line:** this repository belongs to the **PerryLink DeepSeek Harness plugin family**, whose current line is `dsh-v0.4.1-alpha.1`.
 
 ## PerryLink DSH Plugin Family
 
